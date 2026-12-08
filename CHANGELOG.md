@@ -2,6 +2,7 @@
 
 ## master
 
+* Support `hledger-lib` v2.
 * Modify rate limiting to not exceed 1 request per second, in accordance with
   new AlphaVantage free API usage requirements.
 

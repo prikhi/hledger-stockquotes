@@ -1,6 +1,6 @@
 cabal-version: 1.12
 
--- This file has been generated from package.yaml by hpack version 0.37.0.
+-- This file has been generated from package.yaml by hpack version 0.39.6.
 --
 -- see: https://github.com/sol/hpack
 
@@ -52,7 +52,7 @@ library
     , base >=4.7 && <5
     , bytestring <1
     , containers <1
-    , hledger-lib >=1.26 && <2
+    , hledger-lib >=1.26 && <3
     , req ==3.*
     , safe >=0.3.5 && <1
     , scientific <1
